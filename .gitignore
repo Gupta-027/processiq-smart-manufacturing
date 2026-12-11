@@ -12,9 +12,17 @@ models/
 reports/
 scripts/
 
+# Workspace notes and generated notebook executions
+/INTERVIEW_GUIDE.md
+/PROJECT_DETAILS.md
+/notebooks/*.local.ipynb
+
 # Local editor settings and credentials
 .vscode/
 .idea/
+.agents/
+.codex/
+.aws/
 .env
 .env.*
 !.env.example

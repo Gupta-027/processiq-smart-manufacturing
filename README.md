@@ -1,4 +1,4 @@
-# ProcessIQ
+# ProcessIQ: Smart Manufacturing Quality Analytics
 
 Manufacturing quality monitoring and anomaly detection with Python and Streamlit.
 
@@ -15,11 +15,17 @@ ProcessIQ analyzes injection moulding sensor data, detects unusual production cy
 
 ## Run locally
 
-Use Python 3.10 or later.
+Use Python 3.10 or later. Create and activate a virtual environment before installing dependencies:
 
 ```bash
-pip install -r requirements.txt
-streamlit run app.py
+python -m venv .venv
+```
+
+Activate it with `.venv\Scripts\Activate.ps1` in PowerShell or `source .venv/bin/activate` on macOS/Linux. Then run:
+
+```bash
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
 ```
 
 The first launch generates the data and trains the models. Later interactions reuse saved models and cached data.
