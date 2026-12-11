@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="64" viewBox="0 0 240 64">
+  <rect x="0" y="3" width="36" height="36" rx="8" fill="#2563EB"/>
+  <text x="18" y="29" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="25" fill="white">P</text>
+  <text x="46" y="30" font-family="Arial,sans-serif" font-weight="700" font-size="28" fill="#172B4D">ProcessIQ</text>
+  <text x="0" y="58" font-family="Arial,sans-serif" font-size="12.5" fill="#526682">Manufacturing Quality Intelligence</text>
+</svg>
